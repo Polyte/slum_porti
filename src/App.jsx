@@ -12,6 +12,7 @@ import SkillsMarquee from './components/SkillsMarquee';
 import Footer from './components/Footer';
 import Lightbox from './components/Lightbox';
 import BackToTop from './components/BackToTop';
+import FloatingBird from './components/FloatingBird';
 
 function App() {
   const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'light');
@@ -87,6 +88,7 @@ function App() {
       <Contact />
       <SkillsMarquee />
       <Footer />
+      <FloatingBird />
       <BackToTop />
       <Lightbox
         isOpen={lightbox.open}

@@ -4,14 +4,14 @@ const services = [
     title: 'Photography',
     desc: 'From intimate portraits to grand events, I capture images that tell your unique story.',
     items: ['Portrait Sessions', 'Event Coverage', 'Product Photography', 'Lifestyle Shoots'],
-    price: 'R299',
+    price: 'R999',
   },
   {
     icon: 'fa-film',
     title: 'Videography',
     desc: 'Cinematic video production that brings your vision to life with stunning visuals.',
     items: ['Music Videos', 'Brand Films', 'Event Videos', 'Social Content'],
-    price: 'R599',
+    price: 'R4599',
     featured: true,
   },
   {

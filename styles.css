@@ -2154,6 +2154,78 @@ section {
 }
 
 /* ===================================
+   FLOATING BIRD - WhatsApp
+   =================================== */
+
+.floating-bird {
+    position: fixed;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    animation: bird-fly 8s ease-in-out infinite;
+}
+
+.floating-bird:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 28px rgba(37, 211, 102, 0.5);
+    animation-play-state: paused;
+}
+
+.floating-bird .bird-icon {
+    animation: bird-flutter 1.2s ease-in-out infinite;
+}
+
+.floating-bird:hover .bird-icon {
+    animation: none;
+}
+
+.floating-bird .bird-tooltip {
+    position: absolute;
+    left: 100%;
+    margin-left: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    background: var(--bg-dark);
+    color: white;
+    font-size: var(--font-sm);
+    font-weight: 500;
+    white-space: nowrap;
+    border-radius: var(--radius-md);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s, visibility 0.2s;
+}
+
+.floating-bird:hover .bird-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+@keyframes bird-fly {
+    0%, 100% { transform: translate(0, 0) rotate(-5deg); }
+    25% { transform: translate(-12px, -15px) rotate(5deg); }
+    50% { transform: translate(-5px, -25px) rotate(-3deg); }
+    75% { transform: translate(-18px, -8px) rotate(8deg); }
+}
+
+@keyframes bird-flutter {
+    0%, 100% { transform: scaleX(1); }
+    50% { transform: scaleX(1.1); }
+}
+
+/* ===================================
    LIGHTBOX
    =================================== */
 
