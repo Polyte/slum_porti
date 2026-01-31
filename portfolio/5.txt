@@ -1,0 +1,28 @@
+📁 PORTFOLIO FOLDER
+==================
+
+Drop your images and videos directly into this folder!
+
+SUPPORTED FORMATS:
+- Images: .jpg, .jpeg, .png, .gif, .webp, .svg
+- Videos: .mp4, .webm, .mov, .avi
+
+HOW TO ADD ITEMS:
+1. Drag and drop your files into this folder
+2. Open script.js in the main folder
+3. Add your files to the portfolioItems array like this:
+
+   const portfolioItems = [
+       { type: 'image', src: 'portfolio/yourphoto.jpg', title: 'Photo Title' },
+       { type: 'video', src: 'portfolio/yourvideo.mp4', title: 'Video Title' },
+   ];
+
+4. Save and refresh index.html in your browser
+
+TIPS:
+- Use descriptive file names
+- Keep videos under 50MB for best performance
+- High-resolution images work best (1920x1080+)
+- You can organize files in subfolders if needed
+
+That's it! Your portfolio will look amazing! 🎨
