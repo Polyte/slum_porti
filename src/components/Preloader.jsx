@@ -15,7 +15,7 @@ export default function Preloader() {
   return (
     <div className="preloader">
       <div className="loader">
-        <span className="loader-text">SLAM RUFF</span>
+        <span className="loader-text">SLAM RUFF loading.....</span>
         <div className="loader-bar" />
       </div>
     </div>
